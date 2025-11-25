@@ -1,0 +1,8 @@
+"uses python:3.10 or python:3.10-slim as a base image.
+Installs the required packages from requirements.txt .
+Copies the necessary files (Python script, templates, static assets).
+Exposes port 5000 or another port if the former is being used by
+another service
+he app connects to a MongoDB database on TCP port 27017 and starts with the
+command:
+python app.p"

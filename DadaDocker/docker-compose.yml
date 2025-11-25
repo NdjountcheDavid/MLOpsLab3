@@ -1,0 +1,13 @@
+version: '3-8'
+
+services: 
+
+  ml-v1:
+    build: ./ml_v1
+    container-name: m1_v1_container
+
+  ml-v2:
+    build: ./ml_v2
+    container-name: m1_v2_container
+
+    #command to run this : demo % docker compose up -d
